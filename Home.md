@@ -1,2 +1,0 @@
-
-# Content version history
