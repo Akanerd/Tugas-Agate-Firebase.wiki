@@ -153,7 +153,7 @@ Ongoing
 #+BEGIN_QUOTE
 ***  4.2 Class Activity 
 #+END_QUOTE
-Ongoing
+![33](https://user-images.githubusercontent.com/85096618/136415048-7bb409a8-7829-4a36-830b-74795d297e73.png)
 
 * 5. Administrative Data
 #+BEGIN_QUOTE
