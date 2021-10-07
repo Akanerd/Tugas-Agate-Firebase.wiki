@@ -77,41 +77,72 @@ Game incremental, juga dikenal sebagai game clicker adalah video game yang gamep
 #+BEGIN_QUOTE
 ***  3.1 Auto Gold Collect
 #+END_QUOTE
+
  Resource berupa gold secara otomatis didapatkan seiring waktu, namun jumlahnya lebih sedikit daripada mendapatkannya secara manual (tap layar).
  - 3.1.1 Implementation 1 - GameManager
-Ditambahkan didalam fungsi update pada game manager.
+   * Ditambahkan didalam fungsi update pada game manager.
  - 3.1.2 Selected Implementation
-Karena tidak ada currency lain selain gold, misalnya silver atau copper, serta gold perlu diakses secara mudah karena merupakan elemen utama.
+   * Karena tidak ada currency lain selain gold, misalnya silver atau copper, serta gold perlu diakses secara mudah karena merupakan elemen utama.
 
-### Tap Gold Collect
+#+BEGIN_QUOTE
+***  3.2 Tap Gold Collect
+#+END_QUOTE
+
 Resource berupa gold didapatkan dengan tap layar.
-#### Implementation 1 - GameManager
-Ditambahkan kedalam fungsi pada game manager dengan me-reference input dari UI button.
-#### Implementation 2 - Tap area
-Tambahkan script pada UI area tap, kemudian akses fungsi GameManager untuk merubah value.
-#### Selected Implementation
-Tap area, karena akses ke game manager lebih mudah karena access modifier script manager tersebut static.
+- 3.2.1 Implementation 1 - GameManager
+  * Ditambahkan kedalam fungsi pada game manager dengan me-reference input dari UI button.
+- 3.2.2  Implementation 2 - Tap area
+  * Tambahkan script pada UI area tap, kemudian akses fungsi GameManager untuk merubah value.
+- 3.2.3 Selected Implementation
+  * Tap area, karena akses ke game manager lebih mudah karena access modifier script manager tersebut static.
 
-### Resource Unlock
+#+BEGIN_QUOTE
+***  3.3 Resource Unlock
+#+END_QUOTE
+
 Membuka resource, perolehan dari setiap gold collect meningkat drastis.
-#### Implementation - Resource
-Jenis resource diatur melalui gamemanager
-#### Selected Implementation
-Menggunakan class resource, karena perbedaan resource satu dengan lainnya tidak signifikan.
+- 3.3.1 Implementation - Resource
+  * Jenis resource diatur melalui gamemanager
+- 3.3.2 Selected Implementation
+  * Menggunakan class resource, karena perbedaan resource satu dengan lainnya tidak signifikan.
 
-### Resource Level Upgrade
+#+BEGIN_QUOTE
+***  3.4 Resource Level Upgrade
+#+END_QUOTE
+
 Meningkatkan resource tertentu, perolehan dari gold collect meningkat.
-#### Implementation - Resource
-Jenis resource diatur melalui gamemanager
-#### Selected Implementation
-Menggunakan resource, karena perbedaan resource satu dengan lainnya tidak signifikan
+ - 3.4.1 Implementation - Resource
+   * Jenis resource diatur melalui gamemanager
+ - 3.4.2 Selected Implementation
+   * Menggunakan resource, karena perbedaan resource satu dengan lainnya tidak signifikan
 
-### Achievement
+#+BEGIN_QUOTE
+***  3.5 Achievement
+#+END_QUOTE
+
 Penghargaan yang diberikan ketika pemain berhasil mencapai kondisi tertentu, yang akan diimplementasikan disini adalah jumlah gold dan status dari resource.
-#### Selected Implementation
-Melalui gameManager, instansiasi controller untuk resource class didalamnya 
+- 3.5.1 Selected Implementation
+  * Melalui gameManager, instansiasi controller untuk resource class didalamnya 
 
-### Progress Local Save-Load
+#+BEGIN_QUOTE
+***  3.6 Progress Local Save-Load
+#+END_QUOTE
+
 Menyimpan progress permainan secara internal sehingga tidak diperlukan pemakaian data internet. Namun ketika data aplikasi pada perangkat dihapus, maka progress akan hilang.
+- 3.6.1 Implementation 1 - PlayerPrefs
+  * Menyimpan data kedalam cache
+- 3.6.2 Implementation 2 - JSON
+  * Menyimpan data kedalam JSON
+- 3.6.3 Selected Implementation
+  * Menggunakan JSON, sehingga dapat sekaligus digunakan untuk cloud save. Selain itu, playerPrefs tidak cocok digunakan untuk menyimpan progress.
+
+
+#+BEGIN_QUOTE
+***  3.7 Progress Cloud Save-Load
+#+END_QUOTE
+### 
+Menyimpan progress permainan secara eksternal sehingga diperlukan pemakaian data internet. Ketika data aplikasi pada perangkat dihapus, maka progress tetap dapat dilanjutkan apabila tersedia koneksi.
+- 3.7.1 Selected Implementation
+  * Menggunakan Firebase sdk, karena mudah diimplementasikan, terdapat sdk jenis lainnya, serta tersedia gratis
 
 
