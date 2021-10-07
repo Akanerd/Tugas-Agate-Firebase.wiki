@@ -149,7 +149,7 @@ Menyimpan progress permainan secara eksternal sehingga diperlukan pemakaian data
 #+BEGIN_QUOTE
 ***  4.1 Class Diagram 
 #+END_QUOTE
-Ongoing
+[[https://drive.google.com/file/d/1lX1X-Z3wp0XXZwN70zC9ZNupoqdIyvXF/view?usp=sharing]]
 #+BEGIN_QUOTE
 ***  4.2 Class Activity 
 #+END_QUOTE
