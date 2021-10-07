@@ -200,4 +200,4 @@ Menyimpan progress permainan secara eksternal sehingga diperlukan pemakaian data
 - 6.1.2 Description
     * Ubahlah Class yang tadinya extends Monobehaviour, menjadi extends *Singleton<TestClass>*.
 
-
+* 7. Other Notes
