@@ -145,4 +145,59 @@ Menyimpan progress permainan secara eksternal sehingga diperlukan pemakaian data
 - 3.7.1 Selected Implementation
   * Menggunakan Firebase sdk, karena mudah diimplementasikan, terdapat sdk jenis lainnya, serta tersedia gratis
 
+* 4. Technical Design
+#+BEGIN_QUOTE
+***  4.1 Class Diagram 
+#+END_QUOTE
+Ongoing
+#+BEGIN_QUOTE
+***  4.2 Class Activity 
+#+END_QUOTE
+Ongoing
+
+* 5. Administrative Data
+#+BEGIN_QUOTE
+***  5.1 Server
+#+END_QUOTE
+
+  |Item       |Value|Note|
+  |-----------|-----|----|
+  |Host IP    |     |    |
+  |Domain name|     |    |
+  |Username   |     |    |
+  |Password   |     |    |
+
+#+BEGIN_QUOTE
+***  5.2 Database
+#+END_QUOTE
+
+  |Item           |Value|Note|
+  |---------------|-----|----|
+  |Host IP        |     |    |
+  |Domain name    |     |    |
+  |Server username|     |    |
+  |Server password|     |    |
+  |DB username    |     |    |
+  |DB password    |     |    |
+
+#+BEGIN_QUOTE
+***  5.3 Other
+#+END_QUOTE
+
+  |Item                   |Value                                      |Note                  |
+  |-----------------------|-------------------------------------------|----------------------|
+  |Google firebase account|muhammad.hafizh0408@gmail.com              |email akun firebase   |
+  |Project number         |790934015950                               |nomor project firebase|
+  |Project id             |dilo-incremental-game-04082001             |id project firebase   |
+
+* 6. Reusable Codes
+
+#+BEGIN_QUOTE
+*** 6.1 Singleton Module
+#+END_QUOTE
+- 6.1.1 Description
+    * Singleton adalah sebuah pattern dalam pemrograman yang bertujuan agar sebuah kelas hanya dapat memiliki sebuah instance, tidak seperti pada kelas yang tidak menerapkan pattern ini dimana bisa ada banyak instance yang tercipta. Modul ini terdiri dari sebuah class bernama *Singleton.cs*
+- 6.1.2 Description
+    * Ubahlah Class yang tadinya extends Monobehaviour, menjadi extends *Singleton<TestClass>*.
+
 
