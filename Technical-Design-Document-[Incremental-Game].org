@@ -15,4 +15,19 @@ Game incremental, juga dikenal sebagai game clicker adalah video game yang gamep
 
 - Game ini ditargetkan untuk pemain casual yang dapat dimainkan ketika sedang Free atau juga bisa di mainkan di sela-sela aktivitas. Tujuan utama dari game ini adalah fleksibilitasnya, dimana pemain dapat memainkan game ini bahkan tanpa menyentuh layar. Objectivenya adalah memanajemen resource dimana resource dapat diperoleh sebanyak mungkin, kemudian perolehan resource dapat ditingkatkan menjadi lebih efektif & efisien dengan menukar resource yang dimilki dalam jumlah tertentu.
 
+#+BEGIN_QUOTE
+***  1.2 Project Scope
+#+END_QUOTE
+- Fitur-fitur yang akan diimplementasikan pada game ini sebagai berikut:
+
+  - Tap Gold Collect
+  - Upgrade level and unlock new resource
+  - Auto collect resource
+  - Unlock achievement resource
+  - Floating Text Output
+  - Save and load data from local storage
+  - Save and load data from cloud storage
+  - Firebase analytics
+
+
 
