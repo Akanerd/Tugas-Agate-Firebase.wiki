@@ -1,6 +1,6 @@
 
 
-** Content version history
+* Content version history
 
 |    Time    | Ver | Author  |     Changes                                       |
 |------------|-----|---------|---------------------------------------------------|
@@ -8,5 +8,5 @@
 | 03/10/2021 | 0.1 | Hafizh |Add feature cloud and local for save or load data|
 
 
-** 1. Introduction
+* 1. Introduction
 Game incremental, juga dikenal sebagai game clicker adalah video game yang gameplaynya sederhana, yaitu cukup dengan click layar gadget berulang kali. Bahkan tanpa input dari pemain pun game ini dapat berjalan secara otomatis, sehingga juga disebut game idle. Pada game ini, player akan meng-ketuk layar untuk mendapakan gold dan gold tersebut digunakan untuk mengupgrade ataupun mengunlock setiap resource yang ada untuk selalu memajukan progress-nya.
