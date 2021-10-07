@@ -29,5 +29,12 @@ Game incremental, juga dikenal sebagai game clicker adalah video game yang gamep
   - Save and load data from cloud storage
   - Firebase analytics
 
+* 2. Technical Overview
 
+#+BEGIN_QUOTE
+***  2.1 Target System Requirements
+#+END_QUOTE
+
+  - <b>Platform/OS</b> : Android 4.1 API level 17
+  - <b>RAM</b> : 512MB
 
