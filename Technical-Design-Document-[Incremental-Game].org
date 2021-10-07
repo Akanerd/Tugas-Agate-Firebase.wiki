@@ -71,3 +71,44 @@ Game incremental, juga dikenal sebagai game clicker adalah video game yang gamep
       | Platform             | Android Mobile |
       |----------------------|----------------|
       | Programming Language | C#             |
+
+* 3. Technical Feature
+### Auto Gold Collect
+Resource berupa gold secara otomatis didapatkan seiring waktu, namun jumlahnya lebih sedikit daripada mendapatkannya secara manual (tap layar).
+#### Implementation 1 - GameManager
+Ditambahkan didalam fungsi update pada game manager.
+#### Selected Implementation
+Karena tidak ada currency lain selain gold, misalnya silver atau copper, serta gold perlu diakses secara mudah karena merupakan elemen utama.
+
+### Tap Gold Collect
+Resource berupa gold didapatkan dengan tap layar.
+#### Implementation 1 - GameManager
+Ditambahkan kedalam fungsi pada game manager dengan me-reference input dari UI button.
+#### Implementation 2 - Tap area
+Tambahkan script pada UI area tap, kemudian akses fungsi GameManager untuk merubah value.
+#### Selected Implementation
+Tap area, karena akses ke game manager lebih mudah karena access modifier script manager tersebut static.
+
+### Resource Unlock
+Membuka resource, perolehan dari setiap gold collect meningkat drastis.
+#### Implementation - Resource
+Jenis resource diatur melalui gamemanager
+#### Selected Implementation
+Menggunakan class resource, karena perbedaan resource satu dengan lainnya tidak signifikan.
+
+### Resource Level Upgrade
+Meningkatkan resource tertentu, perolehan dari gold collect meningkat.
+#### Implementation - Resource
+Jenis resource diatur melalui gamemanager
+#### Selected Implementation
+Menggunakan resource, karena perbedaan resource satu dengan lainnya tidak signifikan
+
+### Achievement
+Penghargaan yang diberikan ketika pemain berhasil mencapai kondisi tertentu, yang akan diimplementasikan disini adalah jumlah gold dan status dari resource.
+#### Selected Implementation
+Melalui gameManager, instansiasi controller untuk resource class didalamnya 
+
+### Progress Local Save-Load
+Menyimpan progress permainan secara internal sehingga tidak diperlukan pemakaian data internet. Namun ketika data aplikasi pada perangkat dihapus, maka progress akan hilang.
+
+
