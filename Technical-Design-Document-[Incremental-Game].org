@@ -35,6 +35,39 @@ Game incremental, juga dikenal sebagai game clicker adalah video game yang gamep
 ***  2.1 Target System Requirements
 #+END_QUOTE
 
-  - <b>Platform/OS</b> : Android 4.1 API level 17
-  - <b>RAM</b> : 512MB
+  - *Platform/OS*: Android 4.1 API level 17
+  - *RAM*: 512MB
 
+#+BEGIN_QUOTE
+***  2.2 Tools Used
+#+END_QUOTE
+
+  | Users |          Tool           |            Use            |
+  |-------|-------------------------|---------------------------|
+  | Prog  |        Java SDK         | jdk_v1.8.0 and jre_v1.8.0 |
+  | Prog  |      Firebase SDK       |           8.3.0           |
+  | Prog  |         Unity           |         2018.3.3f1        |
+  | Prog  | Visual Studio Community |         2019         
+
+#+BEGIN_QUOTE
+***  2.3 Engines & Middleware
+#+END_QUOTE
+- Game ini akan dibuat dengan menggunakan Unity3D game engine dan Template project yang digunakan adalah 2D, sehingga physics dalam game juga menggunakan fitur Physics2D dari Unity.
+
+#+BEGIN_QUOTE
+***  2.4 File Format
+#+END_QUOTE
+
+  |     Type     |  Format      |           Note            |
+  |--------------|--------------|---------------------------|
+  | Asset        | .png         | image used in game        |
+  | Code Script  | .cs          | Game Script               |
+  | Data         | .json        | For save or transfer data |
+
+** 2.5 Technical Code
+#+BEGIN_QUOTE
+*** 2.5.1 Technical specification
+#+END_QUOTE
+      | Platform             | Android Mobile |
+      |----------------------|----------------|
+      | Programming Language | C#             |
