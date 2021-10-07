@@ -20,14 +20,14 @@ Game incremental, juga dikenal sebagai game clicker adalah video game yang gamep
 #+END_QUOTE
 - Fitur-fitur yang akan diimplementasikan pada game ini sebagai berikut:
 
-  - Tap Gold Collect
-  - Upgrade level and unlock new resource
-  - Auto collect resource
-  - Unlock achievement resource
-  - Floating Text Output
-  - Save and load data from local storage
-  - Save and load data from cloud storage
-  - Firebase analytics
+  * Auto Gold Collect
+  * Tap Gold Collect
+  * Resource Unlock
+  * Resource Level Upgrade
+  * Achievement
+  * Progress Local Save-Load
+  * Progress Cloud Save-Load
+
 
 * 2. Technical Overview
 
