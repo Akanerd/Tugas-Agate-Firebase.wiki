@@ -73,11 +73,14 @@ Game incremental, juga dikenal sebagai game clicker adalah video game yang gamep
       | Programming Language | C#             |
 
 * 3. Technical Feature
-### Auto Gold Collect
-Resource berupa gold secara otomatis didapatkan seiring waktu, namun jumlahnya lebih sedikit daripada mendapatkannya secara manual (tap layar).
-#### Implementation 1 - GameManager
+
+#+BEGIN_QUOTE
+***  3.1 Auto Gold Collect
+#+END_QUOTE
+ Resource berupa gold secara otomatis didapatkan seiring waktu, namun jumlahnya lebih sedikit daripada mendapatkannya secara manual (tap layar).
+ - 3.1.1 Implementation 1 - GameManager
 Ditambahkan didalam fungsi update pada game manager.
-#### Selected Implementation
+ - 3.1.2 Selected Implementation
 Karena tidak ada currency lain selain gold, misalnya silver atau copper, serta gold perlu diakses secara mudah karena merupakan elemen utama.
 
 ### Tap Gold Collect
