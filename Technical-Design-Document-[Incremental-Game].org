@@ -140,7 +140,7 @@ Menyimpan progress permainan secara internal sehingga tidak diperlukan pemakaian
 #+BEGIN_QUOTE
 ***  3.7 Progress Cloud Save-Load
 #+END_QUOTE
-### 
+
 Menyimpan progress permainan secara eksternal sehingga diperlukan pemakaian data internet. Ketika data aplikasi pada perangkat dihapus, maka progress tetap dapat dilanjutkan apabila tersedia koneksi.
 - 3.7.1 Selected Implementation
   * Menggunakan Firebase sdk, karena mudah diimplementasikan, terdapat sdk jenis lainnya, serta tersedia gratis
