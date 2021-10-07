@@ -9,8 +9,10 @@
 * 1. Introduction
 Game incremental, juga dikenal sebagai game clicker adalah video game yang gameplaynya sederhana, yaitu cukup dengan click layar gadget berulang kali. Bahkan tanpa input dari pemain pun game ini dapat berjalan secara otomatis, sehingga juga disebut game idle. Pada game ini, player akan meng-ketuk layar untuk mendapakan gold dan gold tersebut digunakan untuk mengupgrade ataupun mengunlock setiap resource yang ada untuk selalu memajukan progress-nya.
 
+#+BEGIN_QUOTE
+***  1.1 Purpose & Objective
+#+END_QUOTE
 
-** 1.1 Purpose & Objective
-Game ini ditargetkan untuk pemain casual yang dapat dimainkan ketika sedang Free atau juga bisa di mainkan di sela-sela aktivitas. Tujuan utama dari game ini adalah fleksibilitasnya, dimana pemain dapat memainkan game ini bahkan tanpa menyentuh layar. Objectivenya adalah memanajemen resource dimana resource dapat diperoleh sebanyak mungkin, kemudian perolehan resource dapat ditingkatkan menjadi lebih efektif & efisien dengan menukar resource yang dimilki dalam jumlah tertentu.
+- Game ini ditargetkan untuk pemain casual yang dapat dimainkan ketika sedang Free atau juga bisa di mainkan di sela-sela aktivitas. Tujuan utama dari game ini adalah fleksibilitasnya, dimana pemain dapat memainkan game ini bahkan tanpa menyentuh layar. Objectivenya adalah memanajemen resource dimana resource dapat diperoleh sebanyak mungkin, kemudian perolehan resource dapat ditingkatkan menjadi lebih efektif & efisien dengan menukar resource yang dimilki dalam jumlah tertentu.
 
 
